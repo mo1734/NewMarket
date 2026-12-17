@@ -1,0 +1,243 @@
+{
+  "products": [
+    {
+      "id": "p1",
+      "name": "Organic Red Tomatoes",
+      "category": "Fresh Vegetables",
+      "seller": "Local Farmers",
+      "price": 1.33,
+      "unit": "per kg",
+      "image": "assets/img/product-tomatoes.jpg",
+      "badge": "Fresh",
+      "stock": 120
+    },
+    {
+      "id": "p2",
+      "name": "Farm Eggs",
+      "category": "Dairy & Eggs",
+      "seller": "Local Farmers",
+      "price": 4.2,
+      "unit": "dozen",
+      "image": "assets/img/product-eggs.jpg",
+      "badge": "Popular",
+      "stock": 80
+    },
+    {
+      "id": "p3",
+      "name": "Fresh Bananas",
+      "category": "Fruits",
+      "seller": "Local Farmers",
+      "price": 0.99,
+      "unit": "per kg",
+      "image": "assets/img/product-bananas.jpg",
+      "badge": "Sweet",
+      "stock": 150
+    },
+    {
+      "id": "p4",
+      "name": "Fresh Whole Milk",
+      "category": "Dairy & Eggs",
+      "seller": "Local Farmers",
+      "price": 2.45,
+      "unit": "1 L",
+      "image": "assets/img/product-milk.jpg",
+      "badge": "Daily",
+      "stock": 200
+    },
+    {
+      "id": "p5",
+      "name": "Premium Basmati Rice",
+      "category": "Pantry",
+      "seller": "Local Farmers",
+      "price": 3.8,
+      "unit": "per kg",
+      "image": "assets/img/product-rice.jpg",
+      "badge": "Premium",
+      "stock": 90
+    },
+    {
+      "id": "p6",
+      "name": "Ripe Avocado",
+      "category": "Fruits",
+      "seller": "Local Farmers",
+      "price": 2.1,
+      "unit": "each",
+      "image": "assets/img/product-avocado.jpg",
+      "badge": "Ripe",
+      "stock": 75
+    },
+    {
+      "id": "p7",
+      "name": "Crisp Apples",
+      "category": "Fruits",
+      "seller": "Orchard Co.",
+      "price": 2.99,
+      "unit": "per kg",
+      "image": "assets/img/product-apple.jpg",
+      "badge": "Crisp",
+      "stock": 110
+    },
+    {
+      "id": "p8",
+      "name": "Sourdough Bread",
+      "category": "Bakery",
+      "seller": "Morning Bakery",
+      "price": 3.5,
+      "unit": "loaf",
+      "image": "assets/img/product-bread.jpg",
+      "badge": "Baked today",
+      "stock": 40
+    },
+    {
+      "id": "p9",
+      "name": "Fresh Carrots",
+      "category": "Fresh Vegetables",
+      "seller": "Local Farmers",
+      "price": 1.1,
+      "unit": "per kg",
+      "image": "assets/img/product-carrots.jpg",
+      "badge": "Crunchy",
+      "stock": 130
+    },
+    {
+      "id": "p10",
+      "name": "Orange Juice",
+      "category": "Beverages",
+      "seller": "Citrus Grove",
+      "price": 3.25,
+      "unit": "1 L",
+      "image": "assets/img/product-juice.jpg",
+      "badge": "Freshly pressed",
+      "stock": 65
+    },
+    {
+      "id": "p11",
+      "name": "Green Lettuce",
+      "category": "Fresh Vegetables",
+      "seller": "Local Farmers",
+      "price": 1.6,
+      "unit": "each",
+      "image": "assets/img/product-lettuce.jpg",
+      "badge": "Leafy",
+      "stock": 95
+    },
+    {
+      "id": "p12",
+      "name": "Atlantic Salmon",
+      "category": "Meat & Fish",
+      "seller": "Harbor Catch",
+      "price": 9.9,
+      "unit": "per kg",
+      "image": "assets/img/product-salmon.jpg",
+      "badge": "Fresh catch",
+      "stock": 35
+    },
+    {
+      "id": "p13",
+      "name": "Strawberries",
+      "category": "Fruits",
+      "seller": "Berry Farm",
+      "price": 4.5,
+      "unit": "500 g",
+      "image": "assets/img/product-strawberries.jpg",
+      "badge": "Seasonal",
+      "stock": 60
+    }
+  ],
+  "categories": [
+    {
+      "id": "c1",
+      "name": "Fresh Vegetables",
+      "count": 23,
+      "image": "assets/img/category-vegetables.jpg",
+      "tint": "tint-blue"
+    },
+    {
+      "id": "c2",
+      "name": "Fruits",
+      "count": 18,
+      "image": "assets/img/category-fruits.jpg",
+      "tint": "tint-blue"
+    },
+    {
+      "id": "c3",
+      "name": "Dairy & Eggs",
+      "count": 8,
+      "image": "assets/img/category-dairy-eggs.jpg",
+      "tint": "tint-purple"
+    },
+    {
+      "id": "c4",
+      "name": "Bakery",
+      "count": 12,
+      "image": "assets/img/category-bakery.jpg",
+      "tint": "tint-pink"
+    },
+    {
+      "id": "c5",
+      "name": "Meat & Fish",
+      "count": 9,
+      "image": "assets/img/category-meat-fish.jpg",
+      "tint": "tint-mint"
+    },
+    {
+      "id": "c6",
+      "name": "Beverages",
+      "count": 13,
+      "image": "assets/img/category-beverages.jpg",
+      "tint": "tint-cream"
+    }
+  ],
+  "orders": [
+    {
+      "id": "FM-89237107",
+      "customer": {
+        "name": "Test User",
+        "email": "test@example.com",
+        "address": "123 Main St",
+        "phone": ""
+      },
+      "items": [
+        {
+          "productId": "p1",
+          "name": "Organic Red Tomatoes",
+          "qty": 2,
+          "price": 1.33
+        }
+      ],
+      "subtotal": 2.66,
+      "shipping": 4.99,
+      "total": 7.65,
+      "status": "confirmed",
+      "createdAt": "2026-12-17T06:33:57.107Z"
+    },
+    {
+      "id": "FM-43412351",
+      "customer": {
+        "name": "jj",
+        "email": "01151540818moh@gmail.com",
+        "address": "شارع السنترال",
+        "phone": ""
+      },
+      "items": [
+        {
+          "productId": "p8",
+          "name": "Sourdough Bread",
+          "qty": 4,
+          "price": 3.5
+        }
+      ],
+      "subtotal": 14,
+      "shipping": 4.99,
+      "total": 18.99,
+      "status": "confirmed",
+      "createdAt": "2026-12-17T21:36:52.351Z"
+    }
+  ],
+  "newsletter": [],
+  "users": [],
+  "carts": {
+    "38b1949a-168e-4dd7-bcf3-d2e80594d7eb": [],
+    "c7907596-2038-4d7c-b680-1d1dfa21b3ae": []
+  }
+}
