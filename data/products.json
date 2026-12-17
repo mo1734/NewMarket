@@ -1,0 +1,132 @@
+﻿[
+  {
+    "id": 1,
+    "name": "Organic Red Tomatoes",
+    "price": 1.33,
+    "image": "assets/img/product-tomatoes.jpg",
+    "category": "Fresh Vegetables",
+    "seller": "Local Farmers",
+    "unit": "per kg",
+    "badge": "Fresh"
+  },
+  {
+    "id": 2,
+    "name": "Farm Eggs",
+    "price": 4.2,
+    "image": "assets/img/product-eggs.jpg",
+    "category": "Dairy & Eggs",
+    "seller": "Local Farmers",
+    "unit": "dozen",
+    "badge": "Popular"
+  },
+  {
+    "id": 3,
+    "name": "Fresh Bananas",
+    "price": 0.99,
+    "image": "assets/img/product-bananas.jpg",
+    "category": "Fruits",
+    "seller": "Local Farmers",
+    "unit": "per kg",
+    "badge": "Sweet"
+  },
+  {
+    "id": 4,
+    "name": "Fresh Whole Milk",
+    "price": 2.45,
+    "image": "assets/img/product-milk.jpg",
+    "category": "Dairy & Eggs",
+    "seller": "Local Farmers",
+    "unit": "1 L",
+    "badge": "Daily"
+  },
+  {
+    "id": 5,
+    "name": "Premium Basmati Rice",
+    "price": 3.8,
+    "image": "assets/img/product-rice.jpg",
+    "category": "Pantry",
+    "seller": "Local Farmers",
+    "unit": "per kg",
+    "badge": "Premium"
+  },
+  {
+    "id": 6,
+    "name": "Ripe Avocado",
+    "price": 2.1,
+    "image": "assets/img/product-avocado.jpg",
+    "category": "Fruits",
+    "seller": "Local Farmers",
+    "unit": "each",
+    "badge": "Ripe"
+  },
+  {
+    "id": 7,
+    "name": "Crisp Apples",
+    "price": 2.99,
+    "image": "assets/img/product-apple.jpg",
+    "category": "Fruits",
+    "seller": "Orchard Co.",
+    "unit": "per kg",
+    "badge": "Crisp"
+  },
+  {
+    "id": 8,
+    "name": "Sourdough Bread",
+    "price": 3.5,
+    "image": "assets/img/product-bread.jpg",
+    "category": "Bakery",
+    "seller": "Morning Bakery",
+    "unit": "loaf",
+    "badge": "Baked today"
+  },
+  {
+    "id": 9,
+    "name": "Fresh Carrots",
+    "price": 1.1,
+    "image": "assets/img/product-carrots.jpg",
+    "category": "Fresh Vegetables",
+    "seller": "Local Farmers",
+    "unit": "per kg",
+    "badge": "Crunchy"
+  },
+  {
+    "id": 10,
+    "name": "Orange Juice",
+    "price": 3.25,
+    "image": "assets/img/product-juice.jpg",
+    "category": "Beverages",
+    "seller": "Citrus Grove",
+    "unit": "1 L",
+    "badge": "Freshly pressed"
+  },
+  {
+    "id": 11,
+    "name": "Green Lettuce",
+    "price": 1.6,
+    "image": "assets/img/product-lettuce.jpg",
+    "category": "Fresh Vegetables",
+    "seller": "Local Farmers",
+    "unit": "each",
+    "badge": "Leafy"
+  },
+  {
+    "id": 12,
+    "name": "Atlantic Salmon",
+    "price": 9.9,
+    "image": "assets/img/product-salmon.jpg",
+    "category": "Meat & Fish",
+    "seller": "Harbor Catch",
+    "unit": "per kg",
+    "badge": "Fresh catch"
+  },
+  {
+    "id": 13,
+    "name": "Strawberries",
+    "price": 4.5,
+    "image": "assets/img/product-strawberries.jpg",
+    "category": "Fruits",
+    "seller": "Berry Farm",
+    "unit": "500 g",
+    "badge": "Seasonal"
+  }
+]
